@@ -1,0 +1,60 @@
+OURCHESS ATTRIBUTION LICENSE
+Version 1.0 — 20 December 2026
+
+Copyright (c) 2026 OurChess project contributors.
+
+1. Definitions
+“Work” means the original parts of the OurChess project distributed with this
+file, excluding third-party software, libraries, engines, artwork, fonts, and
+other materials identified in THIRD-PARTY-NOTICES.md or in their own notices.
+“Your Project” means a project that copies, adapts, incorporates, or redistributes
+all or part of the Work.
+
+2. Permission
+You may use, copy, modify, and redistribute the Work, including for commercial
+purposes, provided that you comply with every condition in this license.
+
+3. Required visible attribution
+If Your Project includes or is based on any part of the Work, you must give clear,
+readable credit to OurChess in the user-facing application itself. The credit may
+be placed in a corner, footer, credits screen, or “About” section, but it must be
+reasonably easy for users to notice and find; it must not be hidden in source code,
+metadata, or documentation alone.
+
+The credit must contain at least:
+“Based on OurChess”
+
+Where reasonably practical, include a link to the original OurChess project or
+its source repository. If the project is modified, do not imply that the modified
+version is the official OurChess release.
+
+4. Preserve notices
+Keep this license and existing copyright and attribution notices with copies or
+substantial portions of the Work. State prominently in Your Project's credits or
+documentation that you have modified the Work if you have made changes.
+
+5. No endorsement
+You may not use the OurChess name, logo, or contributor names to imply endorsement
+of Your Project without prior permission, except for the factual attribution
+required by section 3.
+
+6. Third-party components
+This license applies only to the original Work. It does not replace, limit, or
+change any license governing third-party components. In particular, Stockfish
+and the Stockfish.js/WebAssembly code identified in THIRD-PARTY-NOTICES.md are
+subject to their own GNU General Public License version 3 (GPLv3) terms. If a
+condition of a third-party license conflicts with this license, the third-party
+license governs that component. You are responsible for complying with all
+applicable third-party license terms when redistributing those components.
+
+7. Disclaimer
+The Work is provided “AS IS”, without warranty of any kind, express or implied,
+to the fullest extent permitted by applicable law. The contributors are not
+liable for any claim, damages, or other liability arising from use of the Work.
+
+8. Termination
+Your permission under this license terminates automatically if you fail to
+comply with its conditions. Rights may be reinstated if the violation is cured
+within 30 days after you become aware of it, to the extent permitted by law.
+
+END OF LICENSE
